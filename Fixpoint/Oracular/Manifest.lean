@@ -1,6 +1,9 @@
 import Mathlib.Data.Set.Basic
 
 
+namespace Oracular
+
+
 def Name := String
 
 inductive Origin
@@ -21,3 +24,6 @@ def Manifest.Holds (M : Manifest) := ∀ c ∈ M.claims, c.stmt
 axiom manifestsHold : ∀ (M : Manifest), M.Holds
 
 -- Better approach: programmatically generate axioms?
+
+
+end Oracular

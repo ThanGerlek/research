@@ -1,8 +1,11 @@
 import Std.Data.HashMap
 import Std.Data.HashSet
+
 open Std
 
-namespace ADI
+
+namespace ReferenceInterpreter
+
 
 /-! ============================================================
     Syntax and abstract values
@@ -265,6 +268,8 @@ def examples : IO Unit := do
     (Let "ω" (L "x" (A (V "x") (V "x")))
       (A (V "ω") (V "ω")))
 
-end ADI
 
-def main : IO Unit := ADI.examples
+end ReferenceInterpreter
+
+
+def main : IO Unit := ReferenceInterpreter.examples

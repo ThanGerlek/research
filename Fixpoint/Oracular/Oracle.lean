@@ -1,4 +1,8 @@
 
+
+namespace Oracular
+
+
 universe u
 
 -- 1. Separate data from obligations. Structures carry no proofs. Every proof-shaped thing is a Prop that lives in the ledger.
@@ -59,3 +63,6 @@ theorem Trust.conclude (T : Trust C P A a) (h : T.Assumptions) : P a := by
   obtain ⟨hs, hr, ho⟩ := h
   obtain ⟨w, hw⟩ := T.observed.get ho
   exact (T.sound.get hs) a w ((T.refines.get hr) a w hw)
+
+
+end Oracular

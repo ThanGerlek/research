@@ -1,3 +1,8 @@
+
+
+namespace DZeroCFA
+
+
 -- Types
 
 def Var := String
@@ -20,6 +25,8 @@ inductive RContext where
   --  structure contains X. So appC_operand contains the operator.
 
 def Cursor := Expr × RContext
+
+end DZeroCFA
 
 
 -- Nondet Monad

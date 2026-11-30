@@ -1,3 +1,8 @@
+
+
+namespace MyMonads
+
+
 -- Monad
 
 class MyMonad.{u,v} (m : Type u → Type v) where
@@ -72,3 +77,6 @@ instance applicativeMyApplicative [minst : MyApplicative m] : Applicative m wher
 instance myApplicativeApplicative [minst : Applicative m] : MyApplicative m where
   pur := pure
   app mf ma := minst.seq mf (λ_ => ma)
+
+
+end MyMonads

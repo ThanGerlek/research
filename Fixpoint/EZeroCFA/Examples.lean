@@ -1,9 +1,9 @@
 import Fixpoint.EZeroCFA.Interpreter
 
+open Cache
 
-open ADI.Cache
 
-namespace ADI.Interp
+namespace EZeroCFA
 
 
 /-! ============================================================
@@ -61,4 +61,5 @@ def examples : IO Unit := do
 
 #eval examples
 
-end ADI.Interp
+
+end EZeroCFA
