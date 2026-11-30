@@ -1,3 +1,8 @@
+
+
+namespace MyMonads
+
+
 abbrev Arrow.{u,v} (α : Type u) (β : Type v) := α → β
 
 
@@ -67,3 +72,6 @@ instance myApplicativeArrowR : Applicative (Arrow r) where
   pure a := fun _ => a
   -- app := {α β : Type} : (r → (α→β)) → (r→α) → (r→β)
   seq ff u_fa := fun x => ff x (u_fa () x)
+
+
+end MyMonads
