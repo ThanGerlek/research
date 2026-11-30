@@ -1,6 +1,9 @@
 import Mathlib.Algebra.Group.Monoid
 
 
+namespace MyMonads
+
+
 -- Reader
 
 def Reader.{u,v} (r : Type u) (α : Type v) := r → α
@@ -101,3 +104,6 @@ def lift (σ) {α β M} [minst : Monad M] (f : α → M β) : α → MyStateT M 
     minst.pure ⟨s, b⟩)
 
 def execStateT [minst : Monad M] (ma : MyStateT M σ α) (s : σ) : M σ := minst.map Prod.fst (ma s)
+
+
+end MyMonads

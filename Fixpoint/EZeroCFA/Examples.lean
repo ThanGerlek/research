@@ -1,7 +1,9 @@
 import Fixpoint.EZeroCFA.Interpreter
 
-
 open Cache
+
+
+namespace EZeroCFA
 
 
 /-! ============================================================
@@ -58,3 +60,6 @@ def examples : IO Unit := do
       (A (V "ω") (V "ω")))
 
 #eval examples
+
+
+end EZeroCFA

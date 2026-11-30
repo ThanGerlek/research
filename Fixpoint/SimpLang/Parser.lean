@@ -1,5 +1,9 @@
 import Fixpoint.SimpLang.Defs
 
+
+namespace SimpLang
+
+
 /-!
 # S-expression parser for SimpLang
 
@@ -296,3 +300,6 @@ def tryParse (src : String) : String :=
 #eval tryParse "(+ 1 2))"         -- trailing input
 #eval tryParse "()"               -- empty list
 #eval tryParse "x y"              -- trailing input
+
+
+end SimpLang

@@ -8,6 +8,7 @@ open Std
 
 namespace Cache
 
+
 /-! A demand-driven fixed-point cache.
 
     Each key holds one element of a lattice. `publish` replaces it with

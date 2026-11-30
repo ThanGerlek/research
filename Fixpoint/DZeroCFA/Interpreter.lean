@@ -4,6 +4,9 @@ import Fixpoint.Cache.Cache
 import Fixpoint.Cache.Defs
 
 
+namespace DZeroCFA
+
+
 -- Equation building
 
 -- Used as part of the memoization key, to indentify which function is being called
@@ -193,3 +196,6 @@ def equation (self : Selv) : Selv
   | ⟨.evaluateMarker, c⟩ => evaluate self c
   | ⟨.exprResolveMarker, c⟩ => exprResolve self c
   | ⟨.callResolveMarker, c⟩ => callResolve self c
+
+
+end DZeroCFA

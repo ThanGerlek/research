@@ -1,7 +1,10 @@
 import Fixpoint.Cache.Cache
 
-
 open Cache
+
+
+namespace Cache.Examples
+
 
 /-! Two caches the 0CFA powerset cannot show.
 
@@ -103,3 +106,6 @@ def demos : IO Unit := do
   IO.println "ok normKey"
 
 #eval demos
+
+
+end Cache.Examples

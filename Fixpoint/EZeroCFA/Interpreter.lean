@@ -1,7 +1,13 @@
 import Fixpoint.Cache.Cache
 import Std.Data.HashMap
 import Std.Data.HashSet
+
 open Std
+
+open Cache
+
+
+namespace EZeroCFA
 
 
 /-! 0CFA interpreter over `Cache.Cache`.
@@ -10,8 +16,6 @@ open Std
     each published set into the cell and re-runs subscribers when the cell
     grows. Recursive calls go through `self`. `bindBang` publishes a set to a
     `.sigma` key, whose producer itself returns nothing. -/
-
-open Cache
 
 /-! ============================================================
     Syntax and abstract values
@@ -132,3 +136,6 @@ def showStore (tbl : HashMap Key (Entry (HashSet Val))) : String :=
       some s!"{x} ↦ {"{" ++ ", ".intercalate shown ++ "}"}"
     | _, _ => none
   "  " ++ "\n  ".intercalate ((items.toArray.qsort (· < ·)).toList)
+
+
+end EZeroCFA

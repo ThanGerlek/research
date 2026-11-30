@@ -1,3 +1,8 @@
+
+
+namespace DZeroCFA
+
+
 -- Types
 
 def Var := String
@@ -42,6 +47,8 @@ def desugar (e : SugExpr) : Expr :=
   | .refE x => .refE x
   | .letE x e ebody => .appE (.lamE x (desugar ebody)) (desugar e)
   | .idE n => .lamE n (.refE n)
+
+end DZeroCFA
 
 
 -- Nondet Monad

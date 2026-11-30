@@ -1,3 +1,8 @@
+
+
+namespace SimpLang
+
+
 abbrev Symbol := String
 
 
@@ -87,3 +92,6 @@ def env_extend (env : Env) (xs : List Symbol) (vs : List Value) : Option Env :=
     | none => none
     | some env => env_extend env xs vs
   | _, _ => none  -- !Warning: error info ("invalid env write") is lost!
+
+
+end SimpLang
