@@ -1,4 +1,4 @@
-import Fixpoint.EZeroCFA_claude.Term
+import Fixpoint.EMaybeCFA_Theories.Term
 
 /-!
 # Run-time string parser (for the CLI's `--prog`)

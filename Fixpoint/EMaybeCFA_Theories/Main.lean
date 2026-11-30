@@ -1,4 +1,4 @@
-import Fixpoint.EZeroCFA_claude.AbsInt
+import Fixpoint.EMaybeCFA_Theories.AbsInt
 
 /-!
     lake exe absint                      # run the demos

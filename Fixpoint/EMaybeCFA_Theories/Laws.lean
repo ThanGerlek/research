@@ -1,7 +1,7 @@
 import Mathlib.Algebra.EuclideanDomain.Basic
 import Mathlib.Algebra.EuclideanDomain.Int
 
-import Fixpoint.EZeroCFA_claude.Domain
+import Fixpoint.EMaybeCFA_Theories.Domain
 
 /-!
 # Soundness laws for domains

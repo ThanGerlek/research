@@ -1,5 +1,5 @@
-import Fixpoint.EZeroCFA_claude.Domain
-import Fixpoint.EZeroCFA_claude.Term
+import Fixpoint.EMaybeCFA_Theories.Domain
+import Fixpoint.EMaybeCFA_Theories.Term
 
 /-!
 # The analyzer, as a pure monotone step

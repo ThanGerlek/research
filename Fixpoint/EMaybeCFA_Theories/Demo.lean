@@ -1,5 +1,5 @@
-import Fixpoint.EZeroCFA_claude.Analyzer
-import Fixpoint.EZeroCFA_claude.Notation
+import Fixpoint.EMaybeCFA_Theories.Analyzer
+import Fixpoint.EMaybeCFA_Theories.Notation
 
 /-!
 # Configuration, domain dispatch, demos, and build-time regression tests

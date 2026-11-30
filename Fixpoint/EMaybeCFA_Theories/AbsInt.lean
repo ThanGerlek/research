@@ -1,7 +1,7 @@
-import Fixpoint.EZeroCFA_claude.Ops
-import Fixpoint.EZeroCFA_claude.Domain
-import Fixpoint.EZeroCFA_claude.Term
-import Fixpoint.EZeroCFA_claude.Notation
-import Fixpoint.EZeroCFA_claude.Parse
-import Fixpoint.EZeroCFA_claude.Analyzer
-import Fixpoint.EZeroCFA_claude.Demo
+import Fixpoint.EMaybeCFA_Theories.Ops
+import Fixpoint.EMaybeCFA_Theories.Domain
+import Fixpoint.EMaybeCFA_Theories.Term
+import Fixpoint.EMaybeCFA_Theories.Notation
+import Fixpoint.EMaybeCFA_Theories.Parse
+import Fixpoint.EMaybeCFA_Theories.Analyzer
+import Fixpoint.EMaybeCFA_Theories.Demo
