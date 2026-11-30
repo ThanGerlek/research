@@ -8,7 +8,6 @@ open Std
 
 namespace Cache
 
-
 /-! A demand-driven fixed-point cache.
 
     Each key holds one element of a lattice. `publish` replaces it with
@@ -28,6 +27,7 @@ namespace Cache
     must return `false`, so a growth is never missed.
 
     `normKey` is applied to every lookup. It must be idempotent. -/
+
 
 /-- One cell: the element published so far, if any, and the waiting
     continuations (newest first). `none` means nothing has been published. -/
