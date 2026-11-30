@@ -1,12 +1,16 @@
 import Fixpoint.SimpLang.Tests
 import Fixpoint.SimpLang.MonadicInterpreter
 
+
+namespace SimpLang.Monadic
+
 /-!
 # Differential tests: `Monadic.interp` vs `interp`
 
 Reuses the case tables of `Tests.lean`; every source program must print identically under both
 interpreters (and at every fuel in `fuelCases`). A failing case makes this file fail to compile.
 -/
+
 
 def showV (v : Value) : String := toString (repr v)
 
@@ -41,3 +45,6 @@ def failingMonadic (cs : List (String × String)) : List (String × String × St
 -- Combined error order is left-nested.
 #guard showV (Monadic.interp (.con "A" [.ref "a", .ref "b", .ref "c"]))
   == showV (interp (.con "A" [.ref "a", .ref "b", .ref "c"]))
+
+
+end SimpLang.Monadic

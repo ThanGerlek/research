@@ -1,5 +1,8 @@
 import Fixpoint.SimpLang.Interpreter
 
+
+namespace SimpLang.Monadic
+
 /-!
 # Monadic interpreter for SimpLang
 
@@ -19,7 +22,6 @@ Everything in `Interpreter.lean` that is already pure (`err`, `checkFn`, `checkC
 `evalBinop`, ...) is reused unchanged.
 -/
 
-namespace Monadic
 
 /-- The evaluation monad: read the environment, or throw an error `Value`. -/
 abbrev Eval := ReaderT Env (Except Value)
@@ -147,4 +149,5 @@ def runEval (m : Eval Value) (env : Env := []) : Value :=
 def interpf (fuel : Nat) (e : Expr) : Value := runEval (eval fuel e)
 def interp := interpf 10000
 
-end Monadic
+
+end SimpLang.Monadic
