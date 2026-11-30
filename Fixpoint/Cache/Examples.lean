@@ -3,13 +3,13 @@ import Fixpoint.Cache.Cache
 
 namespace Cache.Examples
 
-
 /-! Two caches the 0CFA powerset cannot show.
 
     * Intervals widen to `top` once their width exceeds 2. The equation keeps
       joining in the next integer, so without widening it would not terminate.
     * Keys are `Nat` and `normKey n = min n 3`. The equation demands `n + 1`,
       and the table contains only `0` through `3`. -/
+
 
 inductive Iv where
   | bot
