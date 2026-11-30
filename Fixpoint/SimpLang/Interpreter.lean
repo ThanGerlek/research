@@ -4,7 +4,6 @@ import Fixpoint.SimpLang.Defs
 
 namespace SimpLang
 
-
 /-!
 # Interpreter for SimpLang
 
@@ -16,6 +15,7 @@ See `LangSpec.md` for the language semantics. Summary of the design:
 * Scoping is lexical: `fn` evaluates to a closure over the current environment.
 * Fuel is consumed by function application only; it bounds call depth.
 -/
+
 
 /-- An error value `"<cat>: <detail>"`. -/
 def err (cat detail : String) : Value := .error s!"{cat}: {detail}"

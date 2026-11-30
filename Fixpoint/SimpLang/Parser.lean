@@ -3,7 +3,6 @@ import Fixpoint.SimpLang.Defs
 
 namespace SimpLang
 
-
 /-!
 # S-expression parser for SimpLang
 
@@ -53,6 +52,8 @@ duplicate parameters / clause variables / tags, and `(app f)` all parse; the int
 them. Errors are `Except.error msg`; the parser never panics. Trailing input after the first
 complete expression is an error.
 -/
+
+
 /-- Raw S-expression: either an atom or a (possibly empty) list. Stage 2 output. -/
 inductive SExpr
   | atom (s : String)
