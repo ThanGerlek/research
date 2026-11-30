@@ -3,6 +3,9 @@ import Mathlib.Algebra.EuclideanDomain.Int
 
 import Fixpoint.EMaybeCFA_Theories.Domain
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Soundness laws for domains
 
@@ -16,7 +19,6 @@ Proof status (compiles):
 * `sorry`: `Interval.lawful` only (arithmetic-heavy; see the comment there).
 -/
 
-namespace AbsInt
 
 /-- All operations of `D` are sound w.r.t. `D.γ`. -/
 structure Domain.Lawful {α : Type} (D : Domain α) : Prop where
@@ -190,6 +192,8 @@ theorem Domain.product_lawful {α β : Type} {D1 : Domain α} {D2 : Domain β}
     have f2 := h2.filter_sound op _ _ x y ha.2 hb.2 hh
     exact ⟨(r.exact _ x).2 ⟨f1.1, f2.1⟩, (r.exact _ y).2 ⟨f1.2, f2.2⟩⟩
 
-end AbsInt
+
+namespace EMaybeCFA_Theories
+
 
 #min_imports

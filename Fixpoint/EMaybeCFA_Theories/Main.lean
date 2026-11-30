@@ -1,5 +1,8 @@
 import Fixpoint.EMaybeCFA_Theories.AbsInt
 
+open EMaybeCFA_Theories
+
+
 /-!
     lake exe absint                      # run the demos
     lake exe absint --prog "<src>" --domain product --k 1
@@ -10,7 +13,6 @@ import Fixpoint.EMaybeCFA_Theories.AbsInt
 embedded syntax instead.
 -/
 
-open AbsInt
 
 structure Cli where
   cfg : Config := {}

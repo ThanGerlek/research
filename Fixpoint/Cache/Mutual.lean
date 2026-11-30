@@ -6,12 +6,16 @@ open Std
 
 open Cache
 
+
+namespace Cache.Examples.Mutual
+
 /-! Two functions, one `self`.
 
     `f` and `g` are keys. Each body publishes its own mark, then demands itself
     and the other through `self`. A demand for a key that is already running
     does not enter the body again: it subscribes and receives the element stored
     so far. Both calls happen in one `run`, so they share a table. -/
+
 
 inductive Fn where
   | f
@@ -81,3 +85,6 @@ def demo : IO Unit := do
     throw <| IO.userError "expected both cells to contain f(0) and g(0)"
 
 #eval demo
+
+
+end Cache.Examples.Mutual

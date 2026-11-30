@@ -1,3 +1,7 @@
+
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Operators
 
@@ -5,7 +9,6 @@ Comparison / arithmetic operators as real inductives (Python used `Literal`
 string types).  Core Lean only; no Mathlib.
 -/
 
-namespace AbsInt
 
 inductive CmpOp where
   | lt | le | gt | ge | eq | ne
@@ -56,4 +59,5 @@ def eval : ArithOp → Int → Int → Int
 
 end ArithOp
 
-end AbsInt
+
+end EMaybeCFA_Theories

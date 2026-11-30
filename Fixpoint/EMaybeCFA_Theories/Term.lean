@@ -1,5 +1,8 @@
 import Fixpoint.EMaybeCFA_Theories.Ops
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Terms
 
@@ -13,7 +16,6 @@ Labels (for lambdas, call sites and `let` binders) are assigned in post-order,
 as before, so `λi#2`-style names in the output are unchanged.
 -/
 
-namespace AbsInt
 
 inductive Raw where
   | num (k : Int)
@@ -86,4 +88,5 @@ def Raw.scope : (ctx : List String) → Raw → Nat → Except String (Tm ctx.le
 def Raw.close (r : Raw) : Except String (Tm 0) :=
   (Raw.scope [] r 0).map (fun p => p.1)
 
-end AbsInt
+
+end EMaybeCFA_Theories

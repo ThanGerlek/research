@@ -1,6 +1,9 @@
 import Fixpoint.EMaybeCFA_Theories.Domain
 import Fixpoint.EMaybeCFA_Theories.Term
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # The analyzer, as a pure monotone step
 
@@ -27,7 +30,6 @@ Termination: the only remaining non-structural loop is `ascend`, bounded by
 (see `ascend`).
 -/
 
-namespace AbsInt
 
 /-- Last `k` call-site labels (k-CFA context). -/
 abbrev Ctx := List Nat
@@ -343,4 +345,5 @@ def showStore (A : Analyzer α) (st : AbsState α) : String :=
 
 end Analyzer
 
-end AbsInt
+
+end EMaybeCFA_Theories

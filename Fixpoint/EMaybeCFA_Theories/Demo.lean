@@ -1,6 +1,9 @@
 import Fixpoint.EMaybeCFA_Theories.Analyzer
 import Fixpoint.EMaybeCFA_Theories.Notation
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Configuration, domain dispatch, demos, and build-time regression tests
 
@@ -10,7 +13,6 @@ original Python implementation (and of a Python model of this pure-step
 formulation, which agrees on every demo).
 -/
 
-namespace AbsInt
 
 inductive DomainName where
   | interval | parity | product | productNoReduce
@@ -130,4 +132,5 @@ def expect (r : Except String Report) (res sto : String) : Bool :=
 #guard expect (runConfig evenProg { domain := .productNoReduce }) "([1,3], top)" "x=([-inf,+inf], even)"
 #guard expect (runConfig evenProg { domain := .product }) "([2,3], top)" "x=([-inf,+inf], even)"
 
-end AbsInt
+
+end EMaybeCFA_Theories

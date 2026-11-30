@@ -1,5 +1,9 @@
 import Fixpoint.DZeroCFA.Interpreter
 
+
+namespace DZeroCFA
+
+
 -- Compact pretty-printers
 def Var.str (x : Var) : String := x
 
@@ -51,3 +55,6 @@ def demo : IO Unit := do
         IO.println s!"\t  ↦ {ppCursor c}"
 
 #eval demo
+
+
+end DZeroCFA

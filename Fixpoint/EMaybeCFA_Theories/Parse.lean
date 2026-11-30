@@ -1,5 +1,8 @@
 import Fixpoint.EMaybeCFA_Theories.Term
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Run-time string parser (for the CLI's `--prog`)
 
@@ -9,7 +12,6 @@ is preferred for programs known at build time; this exists only for programs
 supplied at run time.
 -/
 
-namespace AbsInt
 
 inductive SExp where
   | atom (s : String)
@@ -81,4 +83,5 @@ def parseRaw (src : String) : Except String Raw := do
   let sx ← parseTokens (tokenize src) [] []
   sx.toRaw
 
-end AbsInt
+
+end EMaybeCFA_Theories

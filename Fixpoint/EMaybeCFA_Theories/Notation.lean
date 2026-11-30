@@ -1,5 +1,8 @@
 import Fixpoint.EMaybeCFA_Theories.Term
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Embedded syntax
 
@@ -19,7 +22,6 @@ Notes
   namespace.
 -/
 
-namespace AbsInt
 
 declare_syntax_cat absexp
 declare_syntax_cat abscmp
@@ -72,4 +74,5 @@ macro_rules
   | `([absexp| (* $a:absexp $b:absexp)]) => `(Raw.arith ArithOp.mul [absexp| $a] [absexp| $b])
   | `([absexp| ($f:absexp $a:absexp)]) => `(Raw.app [absexp| $f] [absexp| $a])
 
-end AbsInt
+
+end EMaybeCFA_Theories

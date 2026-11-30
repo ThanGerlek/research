@@ -1,5 +1,8 @@
 import Fixpoint.EMaybeCFA_Theories.Ops
 
+
+namespace EMaybeCFA_Theories
+
 /-!
 # Abstract domains (operations + concretization)
 
@@ -13,7 +16,6 @@ lattice.  `Domain.product` takes a proof-carrying `Reducer`, so a reduced
 product is exact by construction.
 -/
 
-namespace AbsInt
 
 structure Domain (α : Type) where
   bot : α
@@ -347,4 +349,5 @@ def intervalParityReducer (ts : List Int) :
     Reducer (Interval.domain ts) Parity.domain :=
   ⟨intervalParity, by sorry⟩
 
-end AbsInt
+
+namespace EMaybeCFA_Theories
