@@ -1,3 +1,8 @@
+
+
+namespace SimpLang
+
+
 def myFold (fn : γ → α → γ) (agg : γ) (as : List α) : γ :=
   match as with
   | [] => agg
@@ -17,3 +22,6 @@ def contains_duplicates {α} [BEq α] (as : List α) : Bool :=
   match x with
   | [] => False
   | _ => True
+
+
+end SimpLang

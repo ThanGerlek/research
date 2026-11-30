@@ -1,7 +1,9 @@
 import Fixpoint.Cache.Cache
 
-
 open Cache
+
+
+namespace Cache.Examples
 
 /-! Two caches the 0CFA powerset cannot show.
 
@@ -9,6 +11,7 @@ open Cache
       joining in the next integer, so without widening it would not terminate.
     * Keys are `Nat` and `normKey n = min n 3`. The equation demands `n + 1`,
       and the table contains only `0` through `3`. -/
+
 
 inductive Iv where
   | bot
@@ -103,3 +106,6 @@ def demos : IO Unit := do
   IO.println "ok normKey"
 
 #eval demos
+
+
+end Cache.Examples

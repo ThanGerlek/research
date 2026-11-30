@@ -28,6 +28,7 @@ namespace Cache
 
     `normKey` is applied to every lookup. It must be idempotent. -/
 
+
 /-- One cell: the element published so far, if any, and the waiting
     continuations (newest first). `none` means nothing has been published. -/
 abbrev Entry (V : Type) := Option V × List (V → IO Unit)

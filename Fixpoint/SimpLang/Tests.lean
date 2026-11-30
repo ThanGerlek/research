@@ -1,6 +1,9 @@
 import Fixpoint.SimpLang.Parser
 import Fixpoint.SimpLang.Interpreter
 
+
+namespace SimpLang.Test
+
 /-!
 # Tests for the SimpLang parser and interpreter
 
@@ -8,6 +11,7 @@ Run with `lake env lean Fixpoint/SimpLang/Tests.lean`. Every table below is chec
 `#guard`, so a failing case makes this file fail to compile; the `#eval` of the failing list
 beforehand prints exactly which cases failed. Expected strings follow `LangSpec.md`.
 -/
+
 
 /-! ## Helpers -/
 
@@ -652,3 +656,6 @@ def countdown (n : Nat) : String :=
 #guard firstDuplicate ["a", "b", "a"] == some "a"
 #guard firstDuplicate ["a", "b", "b", "a"] == some "a"
 #guard firstDuplicate [] == none
+
+
+end SimpLang.Test
