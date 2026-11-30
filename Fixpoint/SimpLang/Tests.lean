@@ -4,7 +4,6 @@ import Fixpoint.SimpLang.Interpreter
 
 namespace SimpLang.Test
 
-
 /-!
 # Tests for the SimpLang parser and interpreter
 
@@ -12,6 +11,7 @@ Run with `lake env lean Fixpoint/SimpLang/Tests.lean`. Every table below is chec
 `#guard`, so a failing case makes this file fail to compile; the `#eval` of the failing list
 beforehand prints exactly which cases failed. Expected strings follow `LangSpec.md`.
 -/
+
 
 /-! ## Helpers -/
 
