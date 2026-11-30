@@ -1,8 +1,8 @@
 import Fixpoint.Cache.Cache
 
-namespace ADI.Widen
 
-open ADI.Cache
+namespace Cache.Examples
+
 
 /-! Two caches the 0CFA powerset cannot show.
 
@@ -105,4 +105,5 @@ def demos : IO Unit := do
 
 #eval demos
 
-end ADI.Widen
+
+end Cache.Examples

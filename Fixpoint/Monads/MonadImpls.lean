@@ -1,9 +1,14 @@
 import Mathlib.Algebra.Group.Defs
 
 
+namespace MyMonads
+
+
 -- Type constructors (needed for type inference)
 
 def Reader (r : Type u) (a : Type u) := r → a
+
+abbrev Arrow.{u,v} (α : Type u) (β : Type v) := α → β
 
 
 -- Monad
@@ -95,5 +100,9 @@ instance myApplicativeReader : Applicative (Reader r) where
   pure a := fun _ => a
   -- app := {α β : Type} : (r → (α→β)) → (r→α) → (r→β)
   seq ff u_fa := fun x => ff x (u_fa () x)
+
+
+end MyMonads
+
 
 #min_imports

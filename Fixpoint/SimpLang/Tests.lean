@@ -1,6 +1,10 @@
 import Fixpoint.SimpLang.Parser
 import Fixpoint.SimpLang.Interpreter
 
+
+namespace SimpLang.Test
+
+
 /-!
 # Tests for the SimpLang parser and interpreter
 
@@ -652,3 +656,6 @@ def countdown (n : Nat) : String :=
 #guard firstDuplicate ["a", "b", "a"] == some "a"
 #guard firstDuplicate ["a", "b", "b", "a"] == some "a"
 #guard firstDuplicate [] == none
+
+
+end SimpLang.Test

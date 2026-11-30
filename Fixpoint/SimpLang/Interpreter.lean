@@ -1,6 +1,10 @@
 import Fixpoint.SimpLang.Helpers
 import Fixpoint.SimpLang.Defs
 
+
+namespace SimpLang
+
+
 /-!
 # Interpreter for SimpLang
 
@@ -198,3 +202,6 @@ end
 /-- Evaluate in the empty environment with the given call-depth fuel. -/
 def interpf (fuel : Nat) (e : Expr) : Value := interp_env fuel [] e
 def interp := interpf 10000
+
+
+end SimpLang

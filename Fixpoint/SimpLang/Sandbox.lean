@@ -2,6 +2,9 @@ import Fixpoint.SimpLang.Parser
 import Fixpoint.SimpLang.Interpreter
 
 
+namespace SimpLang.Sandbox
+
+
 def tryInterp (src : String) : Std.Format :=
   match parse src with
   | .ok e => repr (interp e)
@@ -42,3 +45,6 @@ def a := tryInterp "(let x 0 (+ x 1))"
 #eval tryInterp "(+ 1 2))"         -- trailing input
 #eval tryInterp "()"               -- empty list
 #eval tryInterp "x y"              -- trailing input
+
+
+end SimpLang.Sandbox

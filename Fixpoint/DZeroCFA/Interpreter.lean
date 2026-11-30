@@ -1,6 +1,9 @@
 import Fixpoint.DZeroCFA.Defs
 
 
+namespace DZeroCFA
+
+
 -- Helpers
 
 def assertApp (cursor : Cursor) : ND Cursor := do
@@ -148,3 +151,6 @@ mutual  -- TODO! Add fixpoint or cache; otherwise recursion will diverge
     | _ => ND.fail
 
 end
+
+
+end DZeroCFA
